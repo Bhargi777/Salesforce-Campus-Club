@@ -52,10 +52,6 @@ export default function Events() {
         <div className="grid gap-10 lg:grid-cols-[1fr_0.45fr] lg:items-end">
 
           <div>
-            <p className="text-[10px] font-semibold uppercase tracking-[0.4em] text-[#42D5FF] sm:text-xs">
-              UP NEXT
-            </p>
-
             <h2
               className="
                 mt-6
@@ -163,7 +159,7 @@ export default function Events() {
                   className="
                     mt-20
                     max-w-xl
-                    text-5xl
+                    text-[clamp(2rem,10vw,3rem)]
                     font-black
                     leading-[0.9]
                     tracking-[-0.06em]

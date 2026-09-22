@@ -1,10 +1,10 @@
-import Landing from "@/components/Landing/page";
-import About from "@/components/about/page";
-import WhatWEDo from "@/components/whatwedo/page";
-import Events from "@/components/activities/page";
-import Community from "@/components/community/page";
-import JoinAgentBlazer from "@/components/join/page";
-import Footer from "@/components/footer/page";
+import Landing from "@/components/Landing/Landing";
+import About from "@/components/about/About";
+import WhatWEDo from "@/components/activities/WhatWeDo";
+import Events from "@/components/activities/Events";
+import Community from "@/components/community/Community";
+import JoinAgentBlazer from "@/components/join/JoinAgentBlazer";
+import Footer from "@/components/footer/Footer";
 
 export default function Home() {
   return(

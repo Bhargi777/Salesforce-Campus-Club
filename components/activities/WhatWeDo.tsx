@@ -38,7 +38,7 @@ export default function WhatWEDo() {
 
   return (
     <section
-      id="activities"
+      id="what-we-do"
       className="relative overflow-hidden bg-[#050B18] text-white"
     >
       {/* Background glow */}

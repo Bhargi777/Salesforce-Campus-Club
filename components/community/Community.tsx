@@ -68,11 +68,11 @@ export default function Community() {
             </p>
 
             <h2
-                className="mt-5 max-w-full pb-3 text-[17vw] font-black leading-[0.9] tracking-[-0.06em] sm:text-[14vw] md:text-[12vw] lg:text-[9vw]">
+                className="mt-5 max-w-full overflow-visible pb-4 text-[17vw] font-black leading-[0.9] tracking-[-0.06em] sm:text-[14vw] md:text-[12vw] lg:text-[9vw]">
                 THE
                 <br />
 
-                <span className="inline-block max-w-full bg-gradient-to-r from-[#0B5CAB] via-[#00A1E0] to-[#8B5CF6] bg-clip-text pb-2 pr-2 text-transparent">
+                <span className="inline-block max-w-full bg-gradient-to-r from-[#0B5CAB] via-[#00A1E0] to-[#8B5CF6] bg-clip-text pb-3 pr-4 text-transparent">
                     COMMUNITY.
                 </span>
             </h2>

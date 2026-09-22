@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function JoinAgentBlazer() {
   return (
     <section
@@ -40,15 +42,15 @@ export default function JoinAgentBlazer() {
           with the AgentBlazer community.
         </p>
 
-        <a
-          href="#"
+        <Link
+          href="/join"
           className="group mt-10 inline-flex items-center gap-4 rounded-full bg-white px-7 py-4 text-sm font-bold tracking-wide text-[#061A40] transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl"
         >
           JOIN AGENTBLAZER
           <span className="text-lg transition-transform duration-300 group-hover:translate-x-1">
             →
           </span>
-        </a>
+        </Link>
       </div>
     </section>
   );

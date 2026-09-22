@@ -2,14 +2,14 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import Navbar from "../navbar/page";
+import Navbar from "../navbar/Navbar";
 
 
 export default function Landing() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <main className="relative min-h-screen overflow-hidden bg-[#050B18] text-white">
+    <main id="home" className="relative min-h-screen overflow-hidden bg-[#050B18] text-white">
       <div className="pointer-events-none absolute -right-40 top-10 h-[600px] w-[600px] rounded-full bg-[#0066FF]/20 blur-[150px]" />
 
       <div className="pointer-events-none absolute -bottom-60 -left-40 h-[550px] w-[550px] rounded-full bg-[#00A1E0]/15 blur-[150px]" />
