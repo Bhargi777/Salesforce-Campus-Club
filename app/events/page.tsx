@@ -203,7 +203,7 @@ export default function EventsPage() {
                     </div>
 
                     <div>
-                      <h3 className="max-w-5xl text-5xl font-black leading-[0.9] tracking-[-0.06em] sm:text-6xl lg:text-[5.5vw]">
+                      <h3 className="max-w-5xl text-[clamp(1.8rem,8vw,3rem)] font-black leading-[0.9] tracking-[-0.06em] sm:text-6xl lg:text-[5.5vw]">
                         AGENTFORCE
                         <br />
                         <span className="text-white/20">WORKSHOP.</span>
