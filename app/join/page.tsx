@@ -480,10 +480,10 @@ export default function JoinPage() {
           </p>
 
 
-          {/* Temporary button */}
-
-          <Link
-            href="/"
+          <a
+            href="https://forms.cloud.microsoft/r/uayWukJAGZ"
+            target="_blank"
+            rel="noopener noreferrer"
             className="
               group
               mt-9
@@ -509,15 +509,13 @@ export default function JoinPage() {
               →
             </span>
 
-          </Link>
-
+          </a>
 
           <p className="mt-4 text-[8px] uppercase tracking-[0.25em] text-white/30">
-            Recruitment form link will be added here
+            Opens Microsoft Forms
           </p>
 
         </div>
-x
       </section>
 
 

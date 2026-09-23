@@ -352,7 +352,7 @@ export default function EventsPage() {
           </p>
 
           <Link
-            href="/#join"
+            href="https://forms.cloud.microsoft/r/uayWukJAGZ" target="_blank" rel="noopener noreferrer"
             className="mt-7 inline-flex items-center gap-4 rounded-full bg-white px-7 py-3.5 text-sm font-bold text-[#061A40] transition duration-300 hover:-translate-y-1 hover:shadow-xl"
           >
             JOIN AGENTBLAZER

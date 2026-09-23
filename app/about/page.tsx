@@ -376,7 +376,7 @@ export default function AboutPage() {
           </p>
 
           <Link
-            href="/#join"
+            href="https://forms.cloud.microsoft/r/uayWukJAGZ" target="_blank" rel="noopener noreferrer"
             className="
               group
               mt-8

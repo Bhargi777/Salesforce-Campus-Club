@@ -435,7 +435,7 @@ export default function TeamPage() {
 
 
           <Link
-            href="/#join"
+            href="https://forms.cloud.microsoft/r/uayWukJAGZ" target="_blank" rel="noopener noreferrer"
             className="
               mt-8
               inline-flex
