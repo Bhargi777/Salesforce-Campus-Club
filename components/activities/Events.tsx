@@ -105,7 +105,6 @@ export default function Events() {
             className="
               group
               relative
-              min-h-[480px]
               overflow-hidden
               rounded-[2rem]
               border
@@ -139,7 +138,7 @@ export default function Events() {
               "
             />
 
-            <div className="relative flex h-full min-h-[400px] flex-col justify-between">
+            <div className="relative flex h-full flex-col justify-between">
 
               <div>
 
@@ -157,12 +156,13 @@ export default function Events() {
 
                 <h3
                   className="
-                    mt-20
+                    mt-10
                     max-w-xl
                     text-[clamp(2rem,10vw,3rem)]
                     font-black
                     leading-[0.9]
                     tracking-[-0.06em]
+                    sm:mt-20
                     sm:text-6xl
                     lg:text-7xl
                   "
@@ -176,7 +176,7 @@ export default function Events() {
 
               </div>
 
-              <div className="mt-12 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+              <div className="mt-8 flex flex-col gap-6 sm:mt-12 sm:flex-row sm:items-end sm:justify-between">
 
                 <p className="max-w-md text-sm leading-6 text-white/40">
                   Hands-on sessions exploring Salesforce, Agentforce and
