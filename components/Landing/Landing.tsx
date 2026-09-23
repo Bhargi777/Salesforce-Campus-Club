@@ -24,8 +24,14 @@ export default function Landing() {
 
         <div className="flex items-center gap-3">
 
-          <div className="flex h-9 w-9 items-center justify-center rounded-full border border-[#69D7FF]/50 bg-[#00A1E0]/10 text-sm font-bold text-[#69D7FF]">
-            A
+          <div className="flex h-9 w-9 items-center justify-center overflow-hidden rounded-full border border-[#69D7FF]/50 bg-[#00A1E0]/10">
+            <Image
+              src="/images/club logo.jpg"
+              alt="AgentBlazer Club Logo"
+              width={36}
+              height={36}
+              className="h-full w-full object-cover"
+            />
           </div>
 
           <div>
@@ -84,7 +90,7 @@ export default function Landing() {
                 <span className="h-px w-8 bg-[#00A1E0]" />
 
               <span className="text-[10px] font-medium uppercase tracking-[0.3em] text-white/40 sm:text-xs">
-                Salesforce Student Community
+                Amrita Vishwa Vidyapeetham, Coimbatore Campus
               </span>
 
             </div>
@@ -106,12 +112,10 @@ export default function Landing() {
 
             {/* Description */}
             <p className="mt-10 max-w-lg text-sm leading-7 text-white/50 sm:text-base">
-
-              A student community exploring{" "}
-              <span className="text-white/80">Salesforce</span>,{" "}
-              <span className="text-white/80">Agentforce</span>, AI and
-              technology — where ideas become experiences.
-
+              Empowering the next generation of{" "}
+              <span className="text-white/80">AI</span> &{" "}
+              <span className="text-white/80">Salesforce</span> innovators
+              through community, collaboration and growth.
             </p>
 
 
@@ -210,7 +214,7 @@ export default function Landing() {
       <div className="absolute bottom-6 left-6 right-6 z-20 flex items-center justify-between sm:left-10 sm:right-10 lg:left-16 lg:right-16">
 
         <p className="text-[9px] uppercase tracking-[0.3em] text-white/25">
-          Learn • Build • Connect
+          Community • Collaboration • Growth
         </p>
 
         <div className="flex items-center gap-3">

@@ -68,7 +68,7 @@ export default function Community() {
             </p>
 
             <h2
-                className="mt-5 max-w-full overflow-visible pb-4 text-[17vw] font-black leading-[0.9] tracking-[-0.06em] sm:text-[14vw] md:text-[12vw] lg:text-[9vw]">
+                className="mt-5 max-w-full overflow-visible pb-4 text-[13vw] font-black leading-[0.9] tracking-[-0.06em] sm:text-[14vw] md:text-[12vw] lg:text-[9vw]">
                 THE
                 <br />
 

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import Navbar from "@/components/navbar/Navbar";
@@ -17,8 +18,14 @@ export default function SiteHeader() {
       <header className="absolute left-0 top-0 z-30 flex w-full items-center justify-between px-6 py-6 sm:px-10 lg:px-14">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-3">
-          <div className="flex h-9 w-9 items-center justify-center rounded-full border border-[#69D7FF]/50 bg-[#00A1E0]/10 text-sm font-bold text-[#69D7FF]">
-            A
+          <div className="flex h-9 w-9 items-center justify-center overflow-hidden rounded-full border border-[#69D7FF]/50 bg-[#00A1E0]/10">
+            <Image
+              src="/images/club logo.jpg"
+              alt="AgentBlazer Club Logo"
+              width={36}
+              height={36}
+              className="h-full w-full object-cover"
+            />
           </div>
 
           <p className="text-sm font-bold tracking-tight text-white">

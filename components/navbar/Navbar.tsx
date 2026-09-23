@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useEffect } from "react";
 
@@ -133,8 +134,14 @@ export default function Navbar({ open, onClose }: NavbarProps) {
         <header className="flex items-center justify-between border-b border-white/10 pb-6">
           {/* Brand */}
           <div className="flex items-center gap-3">
-            <div className="flex h-9 w-9 items-center justify-center rounded-full border border-[#69D7FF]/50 bg-[#00A1E0]/10 text-sm font-bold text-[#69D7FF]">
-              A
+            <div className="flex h-9 w-9 items-center justify-center overflow-hidden rounded-full border border-[#69D7FF]/50 bg-[#00A1E0]/10">
+              <Image
+                src="/images/club logo.jpg"
+                alt="AgentBlazer Club Logo"
+                width={36}
+                height={36}
+                className="h-full w-full object-cover"
+              />
             </div>
 
             <div>
@@ -266,11 +273,11 @@ export default function Navbar({ open, onClose }: NavbarProps) {
         ================================================= */}
         <footer className="flex items-center justify-between border-t border-white/10 pt-5">
           <p className="text-[9px] uppercase tracking-[0.3em] text-white/25">
-            Learn • Build • Connect
+            Community • Collaboration • Growth
           </p>
 
           <p className="text-[9px] uppercase tracking-[0.25em] text-white/25">
-            Salesforce Student Community
+            Amrita Vishwa Vidyapeetham
           </p>
         </footer>
       </div>

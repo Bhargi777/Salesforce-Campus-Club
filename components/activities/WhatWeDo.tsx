@@ -142,7 +142,7 @@ export default function WhatWEDo() {
                       ${
                         isActive
                           ? "text-[#69D7FF]"
-                          : "text-white/20"
+                          : "text-[#69D7FF] lg:text-white/20"
                       }
                     `}
                   >
@@ -160,7 +160,7 @@ export default function WhatWEDo() {
                       ${
                         isActive
                           ? "translate-x-1 text-white"
-                          : "text-white/30"
+                          : "text-white lg:translate-x-0 lg:text-white/30"
                       }
                     `}
                   >
@@ -176,7 +176,7 @@ export default function WhatWEDo() {
                       ${
                         isActive
                           ? "opacity-100"
-                          : "opacity-40"
+                          : "opacity-100 lg:opacity-40"
                       }
                     `}
                   >
@@ -202,7 +202,7 @@ export default function WhatWEDo() {
                             ${
                               isActive
                                 ? "border-[#69D7FF]/20 bg-[#69D7FF]/5 text-[#69D7FF]"
-                                : "border-white/10 text-white/25"
+                                : "border-[#69D7FF]/20 bg-[#69D7FF]/5 text-[#69D7FF] lg:border-white/10 lg:bg-transparent lg:text-white/25"
                             }
                           `}
                         >
@@ -255,7 +255,7 @@ export default function WhatWEDo() {
         <div className="mt-16 flex flex-col gap-5 border-t border-white/10 pt-7 sm:flex-row sm:items-center sm:justify-between">
 
           <p className="text-[10px] uppercase tracking-[0.3em] text-white/25">
-            Learn • Build • Compete • Connect
+            Community • Collaboration • Growth
           </p>
 
           <p className="max-w-sm text-xs leading-5 text-white/30 sm:text-right">

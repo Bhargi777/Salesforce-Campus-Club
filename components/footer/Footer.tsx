@@ -42,8 +42,14 @@ export default function Footer() {
               href="/"
               className="group inline-flex items-center gap-3"
             >
-              <div className="flex h-11 w-11 items-center justify-center rounded-full border border-[#69D7FF]/40 bg-[#00A1E0]/10 text-sm font-bold text-[#69D7FF] transition group-hover:bg-[#00A1E0]/20">
-                A
+              <div className="flex h-11 w-11 items-center justify-center overflow-hidden rounded-full border border-[#69D7FF]/40 bg-[#00A1E0]/10 transition group-hover:bg-[#00A1E0]/20">
+                <Image
+                  src="/images/club logo.jpg"
+                  alt="AgentBlazer Club Logo"
+                  width={44}
+                  height={44}
+                  className="h-full w-full object-cover"
+                />
               </div>
 
               <span className="text-xl font-bold tracking-tight">
@@ -52,12 +58,12 @@ export default function Footer() {
             </Link>
 
             <h2 className="mt-8 max-w-sm text-2xl font-semibold leading-tight sm:text-3xl">
-              Learn. Build. Connect.
+              Community. Collaboration. Growth.
             </h2>
 
             <p className="mt-4 max-w-sm text-sm leading-6 text-white/45">
-              A student community exploring Salesforce, Agentforce, AI,
-              technology and innovation.
+              Empowering the next generation of AI &amp; Salesforce innovators
+              at Amrita Vishwa Vidyapeetham, Coimbatore Campus.
             </p>
 
 
@@ -199,7 +205,7 @@ export default function Footer() {
           </p>
 
           <p>
-            Salesforce Student Community
+            Amrita Vishwa Vidyapeetham, Coimbatore Campus
           </p>
 
         </div>

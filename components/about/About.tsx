@@ -203,7 +203,7 @@ export default function About() {
           <div className="ml-auto flex items-center gap-3 text-[9px] font-semibold uppercase tracking-[0.25em] text-[#0B5CAB]">
             <span className="h-2 w-2 rounded-full bg-[#00A1E0]" />
 
-            Learn • Build • Connect
+            Community • Collaboration • Growth
           </div>
         </div>
       </div>
