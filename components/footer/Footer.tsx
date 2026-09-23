@@ -53,7 +53,7 @@ export default function Footer() {
               </div>
 
               <span className="text-xl font-bold tracking-tight">
-                Agent<span className="text-[#69D7FF]">Blazer</span>
+                Agent<span className="text-[#69D7FF]">blazer</span>
               </span>
             </Link>
 

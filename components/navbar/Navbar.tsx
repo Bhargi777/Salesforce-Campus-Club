@@ -146,7 +146,7 @@ export default function Navbar({ open, onClose }: NavbarProps) {
 
             <div>
               <p className="text-sm font-bold tracking-tight text-white">
-                Agent<span className="text-[#69D7FF]">Blazer</span>
+                Agent<span className="text-[#69D7FF]">blazer</span>
               </p>
 
               <p className="mt-0.5 text-[8px] uppercase tracking-[0.3em] text-white/30">

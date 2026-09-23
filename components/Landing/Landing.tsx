@@ -36,7 +36,7 @@ export default function Landing() {
 
           <div>
             <p className="text-sm font-bold tracking-tight">
-              Agent<span className="text-[#69D7FF]">Blazer</span>
+              Agent<span className="text-[#69D7FF]">blazer</span>
             </p>
 
           </div>
