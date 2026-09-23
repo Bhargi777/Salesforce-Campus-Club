@@ -95,7 +95,7 @@ export default function JoinPage() {
             <span className="h-px w-10 bg-[#00A1E0]" />
 
             <span className="text-[9px] uppercase tracking-[0.35em] text-white/40 sm:text-[10px]">
-              AgentBlazer Recruitment
+              Agentblazer Recruitment
             </span>
 
           </div>
@@ -163,7 +163,7 @@ export default function JoinPage() {
             <div>
 
               <p className="text-[9px] font-semibold uppercase tracking-[0.35em] text-[#0B5CAB]">
-                Why AgentBlazer?
+                Why Agentblazer?
               </p>
 
               <h2 className="mt-5 text-6xl font-black leading-[0.84] tracking-[-0.07em] sm:text-8xl lg:text-[7vw]">

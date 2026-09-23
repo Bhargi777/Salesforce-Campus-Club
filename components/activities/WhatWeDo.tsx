@@ -85,7 +85,7 @@ export default function WhatWEDo() {
           <div className="flex items-end lg:pb-5">
 
             <p className="max-w-md text-sm leading-7 text-white/45 sm:text-base">
-              AgentBlazer is built around learning through action. From
+              Agentblazer is built around learning through action. From
               workshops and experiments to projects and competitions, there is
               always something to explore.
             </p>

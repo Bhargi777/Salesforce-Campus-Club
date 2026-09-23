@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Team",
   description:
-    "Meet the people behind AgentBlazer — the team driving the community forward.",
+    "Meet the people behind Agentblazer — the team driving the community forward.",
 };
 
 export default function TeamLayout({

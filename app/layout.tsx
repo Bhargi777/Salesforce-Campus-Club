@@ -4,12 +4,12 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "AgentBlazer Club",
-    template: "%s | AgentBlazer",
+    default: "AGENTBLAZER CLUB",
+    template: "%s | Agentblazer",
   },
   description:
-    "AgentBlazer is a student community exploring Salesforce, Agentforce, AI and technology — where ideas become experiences.",
-  keywords: ["AgentBlazer", "Salesforce", "Agentforce", "AI", "student community", "tech club"],
+    "Agentblazer is a student community exploring Salesforce, Agentforce, AI and technology — where ideas become experiences.",
+  keywords: ["Agentblazer", "Salesforce", "Agentforce", "AI", "student community", "tech club"],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

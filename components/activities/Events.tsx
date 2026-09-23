@@ -312,7 +312,7 @@ export default function Events() {
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
 
             <p className="max-w-lg text-sm leading-6 text-white/30">
-              Something new is always happening inside AgentBlazer.
+              Something new is always happening inside Agentblazer.
             </p>
 
             <span className="text-[9px] font-semibold uppercase tracking-[0.35em] text-[#42D5FF]">

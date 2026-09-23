@@ -52,7 +52,7 @@ const team = [
     number: "07",
     role: "PUBLIC RELATION HEAD",
     description:
-      "Helps AgentBlazer connect with the wider community through communication, outreach and collaborations.",
+      "Helps Agentblazer connect with the wider community through communication, outreach and collaborations.",
     accent: "from-[#0B5CAB] to-[#8B5CF6]",
   },
 ];
@@ -97,7 +97,7 @@ export default function TeamPage() {
             <span className="h-px w-10 bg-[#00A1E0]" />
 
             <span className="text-[9px] uppercase tracking-[0.35em] text-white/40 sm:text-[10px]">
-              The people behind AgentBlazer
+              The people behind Agentblazer
             </span>
 
           </div>
@@ -139,7 +139,7 @@ export default function TeamPage() {
             </h2>
 
             <p className="max-w-md text-sm leading-7 text-white/40">
-              AgentBlazer is powered by students who help create spaces to
+              Agentblazer is powered by students who help create spaces to
               learn, build, compete and connect.
             </p>
 
@@ -165,7 +165,7 @@ export default function TeamPage() {
             <div>
 
               <p className="text-[9px] font-semibold uppercase tracking-[0.35em] text-[#0B5CAB]">
-                AgentBlazer Leadership
+                Agentblazer Leadership
               </p>
 
               <h2 className="mt-4 text-6xl font-black leading-[0.84] tracking-[-0.07em] sm:text-8xl lg:text-[7vw]">
@@ -182,7 +182,7 @@ export default function TeamPage() {
 
             <p className="max-w-sm text-sm leading-7 text-[#061A40]/45">
               Our leadership team helps turn ideas into activities, resources
-              and experiences for the AgentBlazer community.
+              and experiences for the Agentblazer community.
             </p>
 
           </div>
@@ -430,7 +430,7 @@ export default function TeamPage() {
 
           <p className="mx-auto mt-7 max-w-xl text-sm leading-7 text-white/60 sm:text-base">
             Our team is growing. Keep an eye out for recruitment updates and
-            opportunities to take part in the next chapter of AgentBlazer.
+            opportunities to take part in the next chapter of Agentblazer.
           </p>
 
 

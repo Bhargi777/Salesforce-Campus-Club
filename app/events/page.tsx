@@ -85,7 +85,7 @@ export default function EventsPage() {
             <span className="h-px w-8 bg-[#00A1E0]" />
 
             <span className="text-[9px] uppercase tracking-[0.35em] text-white/40 sm:text-[10px]">
-              AgentBlazer Activities
+              Agentblazer Activities
             </span>
           </div>
 
@@ -306,7 +306,7 @@ export default function EventsPage() {
 
                     <div className="mt-8 flex items-center justify-between">
                       <span className="text-[8px] uppercase tracking-[0.25em] text-[#69D7FF]/50">
-                        AgentBlazer Club
+                        AGENTBLAZER CLUB
                       </span>
 
                       <span className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-white/40 transition duration-300 group-hover:border-[#69D7FF]/40 group-hover:text-[#69D7FF]">

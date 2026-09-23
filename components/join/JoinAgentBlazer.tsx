@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export default function JoinAgentBlazer() {
+export default function JoinAgentblazer() {
   return (
     <section
       id="join"
@@ -39,7 +39,7 @@ export default function JoinAgentBlazer() {
 
         <p className="mt-8 max-w-xl text-base leading-7 text-white/75 sm:text-lg">
           Learn together. Build real projects. Compete, connect and grow
-          with the AgentBlazer community.
+          with the Agentblazer community.
         </p>
 
         <a

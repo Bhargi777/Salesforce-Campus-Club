@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Explore projects built by the AgentBlazer community — collaborative builds powered by Salesforce, Agentforce and AI.",
+    "Explore projects built by the Agentblazer community — collaborative builds powered by Salesforce, Agentforce and AI.",
 };
 
 export default function ProjectsLayout({

@@ -3,7 +3,7 @@ import About from "@/components/about/About";
 import WhatWEDo from "@/components/activities/WhatWeDo";
 import Events from "@/components/activities/Events";
 import Community from "@/components/community/Community";
-import JoinAgentBlazer from "@/components/join/JoinAgentBlazer";
+import JoinAgentblazer from "@/components/join/JoinAgentblazer";
 import Footer from "@/components/footer/Footer";
 
 export default function Home() {
@@ -14,7 +14,7 @@ export default function Home() {
       <WhatWEDo />
       <Community />
       <Events />
-      <JoinAgentBlazer />
+      <JoinAgentblazer />
       <Footer />
     </main>
   );

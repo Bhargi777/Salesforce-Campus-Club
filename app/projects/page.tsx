@@ -21,7 +21,7 @@ const projects = [
     category: "AI",
     title: "Project Two",
     description:
-      "An experimental project built during an AgentBlazer Build Session.",
+      "An experimental project built during an Agentblazer Build Session.",
     tags: ["AI", "BUILD"],
     featured: false,
   },
@@ -93,7 +93,7 @@ export default function ProjectsPage() {
             <span className="h-px w-10 bg-[#00A1E0]" />
 
             <span className="text-[9px] uppercase tracking-[0.35em] text-white/40 sm:text-[10px]">
-              AgentBlazer Builds
+              Agentblazer Builds
             </span>
 
           </div>
@@ -334,7 +334,7 @@ export default function ProjectsPage() {
                     <div className="mt-10 flex items-center justify-between">
 
                       <span className="text-[8px] uppercase tracking-[0.25em] text-[#69D7FF]/50">
-                        AgentBlazer Club
+                        AGENTBLAZER CLUB
                       </span>
 
                       <button
@@ -579,7 +579,7 @@ export default function ProjectsPage() {
 
           <p className="mx-auto mt-7 max-w-xl text-sm leading-7 text-white/60 sm:text-base">
             Find a team, experiment and turn your idea into something real
-            with AgentBlazer.
+            with Agentblazer.
           </p>
 
 

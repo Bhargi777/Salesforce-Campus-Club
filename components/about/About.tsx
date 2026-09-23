@@ -82,7 +82,7 @@ export default function About() {
             {/* Description */}
             <div className="mt-10 max-w-2xl">
               <p className="text-base font-medium leading-7 text-[#061A40]/75 sm:text-lg">
-                AgentBlazer began with a simple idea: explore Salesforce&apos;s
+                Agentblazer began with a simple idea: explore Salesforce&apos;s
                 fast-moving AI ecosystem together, instead of figuring it all
                 out alone.
               </p>
