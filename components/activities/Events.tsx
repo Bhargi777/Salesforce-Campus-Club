@@ -66,7 +66,7 @@ export default function Events() {
                 lg:text-[7.5vw]
               "
             >
-              WHAT'S
+              WHAT&apos;S
               <br />
 
               <span

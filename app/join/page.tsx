@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 
 import SiteHeader from "@/components/header/SiteHeader";
 import Footer from "@/components/footer/Footer";
