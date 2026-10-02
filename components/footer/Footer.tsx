@@ -15,7 +15,7 @@ const navigation = [
     title: "Community",
     links: [
       { name: "Team", href: "/team" },
-      { name: "Join Us", href: "/join" },
+      { name: "Join Us", href: "https://forms.cloud.microsoft/r/uayWukJAGZ" },
     ],
   },
 ];
@@ -143,17 +143,29 @@ export default function Footer() {
 
                 <div className="mt-6 flex flex-col gap-4">
 
-                  {section.links.map((link) => (
-                    <Link
-                      key={link.name}
-                      href={link.href}
-                      className="group flex items-center gap-2 text-sm font-medium text-white/65 transition hover:text-white"
-                    >
-                      <span className="h-px w-0 bg-[#69D7FF] transition-all duration-300 group-hover:w-3" />
-
-                      {link.name}
-                    </Link>
-                  ))}
+                  {section.links.map((link) =>
+                    link.href.startsWith("https") ? (
+                      <a
+                        key={link.name}
+                        href={link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group flex items-center gap-2 text-sm font-medium text-white/65 transition hover:text-white"
+                      >
+                        <span className="h-px w-0 bg-[#69D7FF] transition-all duration-300 group-hover:w-3" />
+                        {link.name}
+                      </a>
+                    ) : (
+                      <Link
+                        key={link.name}
+                        href={link.href}
+                        className="group flex items-center gap-2 text-sm font-medium text-white/65 transition hover:text-white"
+                      >
+                        <span className="h-px w-0 bg-[#69D7FF] transition-all duration-300 group-hover:w-3" />
+                        {link.name}
+                      </Link>
+                    )
+                  )}
 
                 </div>
 
@@ -178,8 +190,10 @@ export default function Footer() {
               opportunities to learn and build together.
             </p>
 
-            <Link
-              href="#join"
+            <a
+              href="https://forms.cloud.microsoft/r/uayWukJAGZ"
+              target="_blank"
+              rel="noopener noreferrer"
               className="group mt-7 inline-flex items-center gap-5 rounded-xl border border-white/10 px-6 py-4 text-sm font-semibold transition hover:border-[#69D7FF]/40 hover:bg-white/[0.03]"
             >
               Become an Agentblazer
@@ -187,7 +201,7 @@ export default function Footer() {
               <span className="transition-transform group-hover:translate-x-1">
                 →
               </span>
-            </Link>
+            </a>
 
           </div>
 
