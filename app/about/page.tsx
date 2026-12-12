@@ -84,7 +84,7 @@ export default function AboutPage() {
             <span className="h-px w-10 bg-[#00A1E0]" />
 
             <span className="text-[9px] uppercase tracking-[0.35em] text-white/40 sm:text-[10px]">
-              The story behind Agentblazer
+              The story behind Salesforce Campus Club
             </span>
           </div>
 
@@ -111,7 +111,7 @@ export default function AboutPage() {
             </h2>
 
             <p className="max-w-md text-sm leading-7 text-white/40">
-              Salesforce moves fast. AI moves even faster. Agentblazer exists
+              Salesforce moves fast. AI moves even faster. Salesforce Campus Club exists
               so exploring both does not have to be something you do alone.
             </p>
           </div>
@@ -141,7 +141,7 @@ export default function AboutPage() {
             <div className="absolute -left-8 top-0 hidden h-full w-px bg-[#061A40]/10 lg:block" />
 
             <p className="text-xl font-medium leading-8 text-[#061A40]/80 sm:text-2xl sm:leading-10">
-              Agentblazer began as a way to make sense of Salesforce&apos;s
+              Salesforce Campus Club began as a way to make sense of Salesforce&apos;s
               fast-moving AI ecosystem together, instead of everyone figuring
               it out alone through scattered Trailhead modules and YouTube
               tutorials.
@@ -397,7 +397,7 @@ export default function AboutPage() {
               hover:shadow-xl
             "
           >
-            JOIN AGENTBLAZER
+            JOIN SALESFORCE CAMPUS CLUB
 
             <span className="transition duration-300 group-hover:translate-x-1">
               →

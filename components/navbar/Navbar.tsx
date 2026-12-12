@@ -137,7 +137,7 @@ export default function Navbar({ open, onClose }: NavbarProps) {
             <div className="flex h-9 w-9 items-center justify-center overflow-hidden rounded-full border border-[#69D7FF]/50 bg-[#00A1E0]/10">
               <Image
                 src="/images/club logo.jpg"
-                alt="AGENTBLAZER CLUB Logo"
+                alt="Salesforce Campus Club Logo"
                 width={36}
                 height={36}
                 className="h-full w-full object-cover"
@@ -146,7 +146,7 @@ export default function Navbar({ open, onClose }: NavbarProps) {
 
             <div>
               <p className="text-sm font-bold tracking-tight text-white">
-                Agent<span className="text-[#69D7FF]">blazer</span>
+                Salesforce <span className="text-[#69D7FF]">Campus Club</span>
               </p>
 
               <p className="mt-0.5 text-[8px] uppercase tracking-[0.3em] text-white/30">

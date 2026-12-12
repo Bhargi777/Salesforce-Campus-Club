@@ -25,7 +25,7 @@ export default function JoinAgentblazer() {
       {/* Content */}
       <div className="relative mx-auto flex max-w-7xl flex-col items-center text-center">
         <p className="mb-5 text-sm font-semibold tracking-[0.3em] text-white/70">
-          AGENTBLAZER CLUB
+          SALESFORCE CAMPUS CLUB
         </p>
 
         <h2 className="max-w-5xl text-[clamp(3.5rem,9vw,8.5rem)] font-black leading-[0.9] tracking-[-0.06em] text-white">
@@ -38,7 +38,7 @@ export default function JoinAgentblazer() {
 
         <p className="mt-8 max-w-xl text-base leading-7 text-white/75 sm:text-lg">
           Learn together. Build real projects. Compete, connect and grow
-          with the Agentblazer community.
+          with the Salesforce Campus Club community.
         </p>
 
         <a
@@ -47,7 +47,7 @@ export default function JoinAgentblazer() {
           rel="noopener noreferrer"
           className="group mt-10 inline-flex items-center gap-4 rounded-full bg-white px-7 py-4 text-sm font-bold tracking-wide text-[#061A40] transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl"
         >
-          JOIN AGENTBLAZER
+          JOIN SALESFORCE CAMPUS CLUB
           <span className="text-lg transition-transform duration-300 group-hover:translate-x-1">
             →
           </span>

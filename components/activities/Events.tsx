@@ -240,11 +240,10 @@ export default function Events() {
 
               {/* Top accent */}
               <div
-                className={`absolute left-0 right-0 top-0 h-[2px] ${
-                  event.number === "02"
+                className={`absolute left-0 right-0 top-0 h-[2px] ${event.number === "02"
                     ? "bg-gradient-to-r from-[#5B8CFF] to-[#8067F5]"
                     : "bg-gradient-to-r from-[#00C6FF] to-[#42D5FF]"
-                }`}
+                  }`}
               />
 
               <div className="flex h-full flex-col justify-between">
@@ -312,7 +311,7 @@ export default function Events() {
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
 
             <p className="max-w-lg text-sm leading-6 text-white/30">
-              Something new is always happening inside Agentblazer.
+              Something new is always happening inside Salesforce Campus Club.
             </p>
 
             <span className="text-[9px] font-semibold uppercase tracking-[0.35em] text-[#42D5FF]">

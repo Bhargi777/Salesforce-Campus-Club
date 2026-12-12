@@ -27,7 +27,7 @@ export default function Landing() {
           <div className="flex h-9 w-9 items-center justify-center overflow-hidden rounded-full border border-[#69D7FF]/50 bg-[#00A1E0]/10">
             <Image
               src="/images/club logo.jpg"
-              alt="AGENTBLAZER CLUB Logo"
+              alt="Salesforce Campus Club Logo"
               width={36}
               height={36}
               className="h-full w-full object-cover"
@@ -36,7 +36,7 @@ export default function Landing() {
 
           <div>
             <p className="text-sm font-bold tracking-tight">
-              Agent<span className="text-[#69D7FF]">blazer</span>
+              Salesforce <span className="text-[#69D7FF]">Campus Club</span>
             </p>
 
           </div>
@@ -101,11 +101,11 @@ export default function Landing() {
               <p className="mb-1 text-sm font-medium uppercase tracking-[0.35em] text-[#69D7FF]">
                 Welcome to
               </p>
-              <h1 className="font-sans text-[20vw] font-black leading-[0.76] tracking-[-0.08em] sm:text-[15vw] lg:text-[10vw]">
-                AGENT
+              <h1 className="font-sans text-[12.5vw] font-black leading-[0.82] tracking-[-0.06em] sm:text-[9.5vw] lg:text-[6.2vw]">
+                SALESFORCE
               </h1>
-              <h1 className="ml-[6vw] bg-gradient-to-r from-white via-[#69D7FF] to-[#1B96FF] bg-clip-text font-sans text-[20vw] font-black leading-[0.82] tracking-[-0.08em] text-transparent sm:text-[15vw] lg:text-[10vw]">
-                BLAZER
+              <h1 className="ml-[4vw] bg-gradient-to-r from-white via-[#69D7FF] to-[#1B96FF] bg-clip-text pb-2 font-sans text-[12vw] font-black leading-[0.86] tracking-[-0.06em] text-transparent sm:text-[9vw] lg:text-[5.8vw]">
+                CAMPUS CLUB
               </h1>
             </div>
 

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Join Us",
   description:
-    "Become an Agentblazer — join a student community learning, building and competing around Salesforce, Agentforce and AI.",
+    "Join Salesforce Campus Club — a student community learning, building and competing around Salesforce, Agentforce and AI.",
 };
 
 export default function JoinLayout({

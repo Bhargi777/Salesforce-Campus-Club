@@ -85,7 +85,7 @@ export default function EventsPage() {
             <span className="h-px w-8 bg-[#00A1E0]" />
 
             <span className="text-[9px] uppercase tracking-[0.35em] text-white/40 sm:text-[10px]">
-              Agentblazer Activities
+              Salesforce Campus Club Activities
             </span>
           </div>
 
@@ -306,7 +306,7 @@ export default function EventsPage() {
 
                     <div className="mt-8 flex items-center justify-between">
                       <span className="text-[8px] uppercase tracking-[0.25em] text-[#69D7FF]/50">
-                        AGENTBLAZER CLUB
+                        SALESFORCE CAMPUS CLUB
                       </span>
 
                       <span className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-white/40 transition duration-300 group-hover:border-[#69D7FF]/40 group-hover:text-[#69D7FF]">
@@ -355,7 +355,7 @@ export default function EventsPage() {
             href="https://forms.cloud.microsoft/r/uayWukJAGZ" target="_blank" rel="noopener noreferrer"
             className="mt-7 inline-flex items-center gap-4 rounded-full bg-white px-7 py-3.5 text-sm font-bold text-[#061A40] transition duration-300 hover:-translate-y-1 hover:shadow-xl"
           >
-            JOIN AGENTBLAZER
+            JOIN SALESFORCE CAMPUS CLUB
             <span>→</span>
           </Link>
         </div>

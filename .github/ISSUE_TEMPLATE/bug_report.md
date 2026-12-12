@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Report a bug or visual/functional issue on the AgentBlazer website
+about: Report a bug or visual/functional issue on the Salesforce Campus Club website
 title: "[Bug]: "
 labels: bug
 assignees: Chittesh249
