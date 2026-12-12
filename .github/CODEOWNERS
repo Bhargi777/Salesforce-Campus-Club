@@ -1,0 +1,9 @@
+# Default reviewer for all files
+* @Chittesh249
+
+# Website configuration
+/app/ @Chittesh249
+/components/ @Chittesh249
+
+# GitHub workflows and security configuration
+/.github/ @Chittesh249
