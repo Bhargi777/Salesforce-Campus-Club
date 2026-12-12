@@ -4,12 +4,12 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "AGENTBLAZER CLUB",
-    template: "%s | Agentblazer",
+    default: "SALESFORCE CAMPUS CLUB",
+    template: "%s | Salesforce Campus Club",
   },
   description:
-    "Agentblazer is a student community exploring Salesforce, Agentforce, AI and technology — where ideas become experiences.",
-  keywords: ["Agentblazer", "Salesforce", "Agentforce", "AI", "student community", "tech club"],
+    "Salesforce Campus Club is a student community exploring Salesforce, Agentforce, AI and technology — where ideas become experiences.",
+  keywords: ["Salesforce Campus Club", "Salesforce", "Agentforce", "AI", "student community", "tech club"],
   icons: {
     icon: "/images/club logo.jpg",
     shortcut: "/images/club logo.jpg",

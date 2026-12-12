@@ -1,6 +1,6 @@
-# AgentBlazer Club Website
+# Salesforce Campus Club Website
 
-Official website for the **AgentBlazer Club** (Amrita Vishwa Vidyapeetham, Coimbatore Campus) — a student community exploring **Salesforce**, **Agentforce**, **AI**, and emerging technologies through workshops, build sessions, and hackathons.
+Official website for the **Salesforce Campus Club** (Amrita Vishwa Vidyapeetham, Coimbatore Campus) — a student community exploring **Salesforce**, **Agentforce**, **AI**, and emerging technologies through workshops, build sessions, and hackathons.
 
 ## Tech Stack
 
@@ -17,7 +17,7 @@ Official website for the **AgentBlazer Club** (Amrita Vishwa Vidyapeetham, Coimb
 | `/` | Home page (Landing, About, What We Do, Community, Events, Join, Footer) |
 | `/about` | Club overview and core activities |
 | `/events` | Workshops, build sessions, and club events |
-| `/join` | Why join AgentBlazer and community highlights |
+| `/join` | Why join Salesforce Campus Club and community highlights |
 | `/projects` | Club projects showcase *(currently under construction)* |
 | `/team` | Club team page *(currently under construction)* |
 

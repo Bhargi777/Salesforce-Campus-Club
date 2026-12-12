@@ -45,7 +45,7 @@ export default function Footer() {
               <div className="flex h-11 w-11 items-center justify-center overflow-hidden rounded-full border border-[#69D7FF]/40 bg-[#00A1E0]/10 transition group-hover:bg-[#00A1E0]/20">
                 <Image
                   src="/images/club logo.jpg"
-                  alt="AGENTBLAZER CLUB Logo"
+                  alt="Salesforce Campus Club Logo"
                   width={44}
                   height={44}
                   className="h-full w-full object-cover"
@@ -53,7 +53,7 @@ export default function Footer() {
               </div>
 
               <span className="text-xl font-bold tracking-tight">
-                Agent<span className="text-[#69D7FF]">blazer</span>
+                Salesforce <span className="text-[#69D7FF]">Campus Club</span>
               </span>
             </Link>
 
@@ -196,7 +196,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               className="group mt-7 inline-flex items-center gap-5 rounded-xl border border-white/10 px-6 py-4 text-sm font-semibold transition hover:border-[#69D7FF]/40 hover:bg-white/[0.03]"
             >
-              Become an Agentblazer
+              Join Salesforce Campus Club
 
               <span className="transition-transform group-hover:translate-x-1">
                 →
@@ -215,7 +215,7 @@ export default function Footer() {
         <div className="mt-16 flex flex-col gap-4 border-t border-white/[0.08] pt-6 text-[10px] uppercase tracking-[0.2em] text-white/25 sm:flex-row sm:items-center sm:justify-between">
 
           <p>
-            © 2026 AGENTBLAZER CLUB. All rights reserved.
+            © 2026 SALESFORCE CAMPUS CLUB. All rights reserved.
           </p>
 
           <p>
