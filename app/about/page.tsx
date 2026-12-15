@@ -256,7 +256,7 @@ export default function AboutPage() {
             <div className="absolute h-[330px] w-[330px] rounded-full border border-[#0B5CAB]/10 bg-white/50 sm:h-[380px] sm:w-[380px]" />
 
             <Image
-              src="/images/Astro.png"
+              src="/images/Astro.webp"
               alt="Astro"
               width={500}
               height={500}

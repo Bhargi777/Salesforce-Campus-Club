@@ -180,7 +180,7 @@ export default function Landing() {
             <div className="relative z-10 transition duration-700 hover:scale-105">
 
               <Image
-                src="/images/Astro.png"
+                src="/images/Astro.webp"
                 alt="Astro"
                 width={600}
                 height={600}
