@@ -3,31 +3,31 @@ import Image from "next/image";
 const characters = [
   {
     name: "Appy",
-    image: "/images/Appy.png",
+    image: "/images/Appy.webp",
     position: "left-[4%] top-[25%]",
     size: "h-40 w-40 sm:h-52 sm:w-52",
   },
   {
     name: "Astro",
-    image: "/images/Astro.png",
+    image: "/images/Astro.webp",
     position: "left-[20%] top-[8%]",
     size: "h-36 w-36 sm:h-48 sm:w-48",
   },
   {
     name: "Codey",
-    image: "/images/Codey.png",
+    image: "/images/Codey.webp",
     position: "right-[18%] top-[8%]",
     size: "h-36 w-36 sm:h-48 sm:w-48",
   },
   {
     name: "Einstein",
-    image: "/images/Einstein.png",
+    image: "/images/Einstein.webp",
     position: "right-[3%] top-[28%]",
     size: "h-40 w-40 sm:h-52 sm:w-52",
   },
   {
     name: "Ruth",
-    image: "/images/Ruth.png",
+    image: "/images/Ruth.webp",
     position: "left-[38%] bottom-[2%]",
     size: "h-40 w-40 sm:h-52 sm:w-52",
   },

@@ -151,7 +151,7 @@ export default function About() {
 
             {/* Appy */}
             <Image
-              src="/images/Appy.png"
+              src="/images/Appy.webp"
               alt="Appy"
               width={500}
               height={500}
