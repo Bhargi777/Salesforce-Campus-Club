@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { ArrowRight } from "lucide-react";
 
 import SiteHeader from "@/components/header/SiteHeader";
 import Footer from "@/components/footer/Footer";
@@ -232,7 +233,7 @@ export default function EventsPage() {
                             group-hover:text-[#69D7FF]
                           "
                         >
-                          →
+                          <ArrowRight className="h-4 w-4" aria-hidden="true" />
                         </button>
                       </div>
                     </div>
@@ -310,7 +311,7 @@ export default function EventsPage() {
                       </span>
 
                       <span className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-white/40 transition duration-300 group-hover:border-[#69D7FF]/40 group-hover:text-[#69D7FF]">
-                        →
+                        <ArrowRight className="h-4 w-4" aria-hidden="true" />
                       </span>
                     </div>
                   </div>
@@ -356,7 +357,7 @@ export default function EventsPage() {
             className="mt-7 inline-flex items-center gap-4 rounded-full bg-white px-7 py-3.5 text-sm font-bold text-[#061A40] transition duration-300 hover:-translate-y-1 hover:shadow-xl"
           >
             JOIN SALESFORCE CAMPUS CLUB
-            <span>→</span>
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </div>
       </section>

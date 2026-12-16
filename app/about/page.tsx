@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
 import SiteHeader from "@/components/header/SiteHeader";
 import Footer from "@/components/footer/Footer";
@@ -400,7 +401,7 @@ export default function AboutPage() {
             JOIN SALESFORCE CAMPUS CLUB
 
             <span className="transition duration-300 group-hover:translate-x-1">
-              →
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </span>
           </Link>
         </div>

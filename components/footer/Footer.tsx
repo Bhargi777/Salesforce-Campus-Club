@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
 const navigation = [
   {
@@ -199,7 +200,7 @@ export default function Footer() {
               Join Salesforce Campus Club
 
               <span className="transition-transform group-hover:translate-x-1">
-                →
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </span>
             </a>
 

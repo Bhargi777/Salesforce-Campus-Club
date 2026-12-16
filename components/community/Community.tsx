@@ -2,34 +2,34 @@ import Image from "next/image";
 
 const characters = [
   {
-    name: "Appy",
-    image: "/images/Appy.webp",
-    position: "left-[4%] top-[25%]",
-    size: "h-40 w-40 sm:h-52 sm:w-52",
-  },
-  {
     name: "Astro",
     image: "/images/Astro.webp",
-    position: "left-[20%] top-[8%]",
-    size: "h-36 w-36 sm:h-48 sm:w-48",
+    cos: 0,
+    sin: -1,
   },
   {
     name: "Codey",
     image: "/images/Codey.webp",
-    position: "right-[18%] top-[8%]",
-    size: "h-36 w-36 sm:h-48 sm:w-48",
+    cos: 0.951,
+    sin: -0.309,
   },
   {
     name: "Einstein",
     image: "/images/Einstein.webp",
-    position: "right-[3%] top-[28%]",
-    size: "h-40 w-40 sm:h-52 sm:w-52",
+    cos: 0.588,
+    sin: 0.809,
   },
   {
     name: "Ruth",
     image: "/images/Ruth.webp",
-    position: "left-[38%] bottom-[2%]",
-    size: "h-40 w-40 sm:h-52 sm:w-52",
+    cos: -0.588,
+    sin: 0.809,
+  },
+  {
+    name: "Appy",
+    image: "/images/Appy.webp",
+    cos: -0.951,
+    sin: -0.309,
   },
 ];
 
@@ -63,12 +63,8 @@ export default function Community() {
 
           <div>
 
-            <p className="text-[10px] font-semibold uppercase tracking-[0.35em] text-[#0B5CAB] sm:text-xs">
-              The people behind the ideas
-            </p>
-
             <h2
-                className="mt-5 max-w-full overflow-visible pb-4 text-[13vw] font-black leading-[0.9] tracking-[-0.06em] sm:text-[14vw] md:text-[12vw] lg:text-[9vw]">
+                className="max-w-full overflow-visible pb-4 text-[13vw] font-black leading-[0.9] tracking-[-0.06em] sm:text-[14vw] md:text-[12vw] lg:text-[9vw]">
                 THE
                 <br />
 
@@ -79,11 +75,6 @@ export default function Community() {
 
           </div>
 
-          <p className="mb-2 hidden max-w-xs text-right text-sm leading-6 text-[#061A40]/40 lg:block">
-            A community built around curiosity, collaboration and the
-            willingness to create something new.
-          </p>
-
         </div>
 
 
@@ -91,13 +82,13 @@ export default function Community() {
             CHARACTER SPACE
         ================================================= */}
 
-        <div className="relative mt-12 min-h-[680px] sm:min-h-[780px]">
+        <div className="relative mt-12 min-h-[500px] [--orbit:220px] sm:min-h-[660px] md:min-h-[760px] md:[--orbit:260px] lg:min-h-[840px] lg:[--orbit:300px]">
 
           {/* Central circle */}
 
-          <div className="absolute left-1/2 top-1/2 h-[280px] w-[280px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-[#0B5CAB]/10 bg-white/60 shadow-[0_30px_100px_rgba(3,45,96,0.08)] backdrop-blur-sm sm:h-[390px] sm:w-[390px]" />
+          <div className="absolute left-1/2 top-1/2 h-[280px] w-[280px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-[#0B5CAB]/10 bg-white/60 shadow-[0_30px_100px_rgba(3,45,96,0.08)] backdrop-blur-sm sm:h-[300px] sm:w-[300px] md:h-[340px] md:w-[340px] lg:h-[390px] lg:w-[390px]" />
 
-          <div className="absolute left-1/2 top-1/2 h-[210px] w-[210px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-[#00A1E0]/10 sm:h-[300px] sm:w-[300px]" />
+          <div className="absolute left-1/2 top-1/2 h-[210px] w-[210px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-[#00A1E0]/10 sm:h-[230px] sm:w-[230px] md:h-[260px] md:w-[260px] lg:h-[300px] lg:w-[300px]" />
 
 
           {/* Central text */}
@@ -122,19 +113,15 @@ export default function Community() {
           </div>
 
 
-          {/* Connecting lines */}
-
-          <div className="pointer-events-none absolute left-1/2 top-1/2 hidden h-[1px] w-[70%] -translate-x-1/2 bg-gradient-to-r from-transparent via-[#0B5CAB]/10 to-transparent sm:block" />
-
-          <div className="pointer-events-none absolute left-1/2 top-1/2 hidden h-[70%] w-[1px] -translate-y-1/2 bg-gradient-to-b from-transparent via-[#0B5CAB]/10 to-transparent sm:block" />
-
-
           {/* Characters */}
 
           {characters.map((character) => (
             <div
               key={character.name}
-              className={`absolute ${character.position} z-10 hidden sm:block`}
+              style={{
+                transform: `translate(calc(-50% + ${character.cos} * var(--orbit)), calc(-50% + ${character.sin} * var(--orbit)))`,
+              }}
+              className="absolute left-1/2 top-1/2 z-10 hidden sm:block"
             >
 
               <div className="group relative">
@@ -144,15 +131,20 @@ export default function Community() {
                   alt={character.name}
                   width={300}
                   height={300}
-                  className={`
-                    ${character.size}
+                  className="
+                    h-32
+                    w-32
                     object-contain
                     drop-shadow-[0_20px_25px_rgba(3,45,96,0.15)]
                     transition-all
                     duration-700
                     group-hover:-translate-y-4
                     group-hover:scale-105
-                  `}
+                    md:h-40
+                    md:w-40
+                    lg:h-48
+                    lg:w-48
+                  "
                 />
 
                 {/* Name */}
@@ -183,32 +175,6 @@ export default function Community() {
                   className="h-20 w-20 object-contain"
                 />
               ))}
-
-            </div>
-
-          </div>
-
-        </div>
-
-
-        {/* =================================================
-            BOTTOM
-        ================================================= */}
-
-        <div className="border-t border-[#061A40]/10 pt-7">
-
-          <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
-
-            <p className="max-w-xl text-sm leading-6 text-[#061A40]/45">
-              Technology becomes more meaningful when people learn, experiment
-              and build together.
-            </p>
-
-            <div className="flex items-center gap-3 text-[9px] font-semibold uppercase tracking-[0.25em] text-[#0B5CAB]">
-
-              <span className="h-2 w-2 rounded-full bg-[#00A1E0]" />
-
-              Learn together • Build together
 
             </div>
 

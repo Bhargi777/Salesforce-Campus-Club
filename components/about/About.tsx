@@ -1,4 +1,44 @@
 import Image from "next/image";
+import { ArrowRight, MessageCircle } from "lucide-react";
+
+const keywords = [
+  {
+    label: "SALESFORCE",
+    pillClass:
+      "border-[#0B5CAB]/25 bg-[#0B5CAB]/10 text-[#0B5CAB] hover:border-[#0B5CAB] hover:bg-[#0B5CAB] hover:text-white",
+    dotClass: "bg-[#0B5CAB] group-hover:bg-white",
+  },
+  {
+    label: "AGENTFORCE",
+    pillClass:
+      "border-[#00A1E0]/30 bg-[#00A1E0]/12 text-[#0077A8] hover:border-[#00A1E0] hover:bg-[#00A1E0] hover:text-white",
+    dotClass: "bg-[#00A1E0] group-hover:bg-white",
+  },
+  {
+    label: "AI",
+    pillClass:
+      "border-[#8B5CF6]/30 bg-[#8B5CF6]/12 text-[#6D28D9] hover:border-[#8B5CF6] hover:bg-[#8B5CF6] hover:text-white",
+    dotClass: "bg-[#8B5CF6] group-hover:bg-white",
+  },
+  {
+    label: "HACKATHONS",
+    pillClass:
+      "border-[#4F46E5]/25 bg-[#4F46E5]/10 text-[#4338CA] hover:border-[#4F46E5] hover:bg-[#4F46E5] hover:text-white",
+    dotClass: "bg-[#4F46E5] group-hover:bg-white",
+  },
+  {
+    label: "BUILD",
+    pillClass:
+      "border-[#1B96FF]/30 bg-[#1B96FF]/12 text-[#0B5CAB] hover:border-[#1B96FF] hover:bg-[#1B96FF] hover:text-white",
+    dotClass: "bg-[#1B96FF] group-hover:bg-white",
+  },
+  {
+    label: "COMMUNITY",
+    pillClass:
+      "border-[#0891B2]/25 bg-[#0891B2]/12 text-[#0E7490] hover:border-[#0891B2] hover:bg-[#0891B2] hover:text-white",
+    dotClass: "bg-[#0891B2] group-hover:bg-white",
+  },
+];
 
 export default function About() {
   return (
@@ -49,10 +89,6 @@ export default function About() {
         <div className="mt-12 grid flex-1 items-center gap-10 lg:mt-6 lg:grid-cols-[1.05fr_0.95fr]">
           {/* LEFT */}
           <div className="relative z-10">
-            <p className="mb-5 text-[10px] font-semibold uppercase tracking-[0.35em] text-[#0B5CAB] sm:text-xs">
-              More than a club.
-            </p>
-
             {/* Main statement */}
             <h3
               className="
@@ -72,11 +108,11 @@ export default function About() {
 
               <br />
 
-              <span className="text-[#061A40]/15">WE BUILD.</span>
+              <span className="text-[#00A1E0]">WE BUILD.</span>
 
               <br />
 
-              <span className="text-[#061A40]/15">WE EXPERIMENT.</span>
+              <span className="text-[#8B5CF6]">WE EXPERIMENT.</span>
             </h3>
 
             {/* Description */}
@@ -102,35 +138,34 @@ export default function About() {
             </div>
 
             {/* Keywords */}
-            <div className="mt-7 flex flex-wrap gap-2">
-              {[
-                "SALESFORCE",
-                "AGENTFORCE",
-                "AI",
-                "HACKATHONS",
-                "BUILD",
-                "COMMUNITY",
-              ].map((item) => (
+            <div className="mt-7 flex flex-wrap gap-2.5">
+              {keywords.map((item) => (
                 <span
-                  key={item}
-                  className="
+                  key={item.label}
+                  className={`
+                    group
+                    inline-flex
+                    items-center
+                    gap-2
                     rounded-full
                     border
-                    border-[#061A40]/10
-                    bg-white/70
                     px-4
                     py-2
                     text-[9px]
-                    font-semibold
+                    font-bold
                     tracking-[0.18em]
-                    text-[#061A40]/50
                     shadow-sm
-                    transition
-                    hover:border-[#0B5CAB]/30
-                    hover:text-[#0B5CAB]
-                  "
+                    transition-all
+                    duration-300
+                    hover:-translate-y-0.5
+                    hover:shadow-md
+                    ${item.pillClass}
+                  `}
                 >
-                  {item}
+                  <span
+                    className={`h-1.5 w-1.5 rounded-full transition-colors duration-300 ${item.dotClass}`}
+                  />
+                  {item.label}
                 </span>
               ))}
             </div>
@@ -173,37 +208,32 @@ export default function About() {
               "
             />
 
-            {/* Community label */}
-            <div className="absolute right-[0%] top-[8%] z-20 rounded-2xl border border-[#061A40]/10 bg-white/90 px-5 py-4 shadow-xl backdrop-blur-md">
-              <p className="text-[9px] uppercase tracking-[0.25em] text-[#0B5CAB]">
-                Community
-              </p>
+            {/* Community speech bubble */}
+            <div className="absolute -top-3 right-0 z-20 flex min-h-[124px] min-w-[200px] items-center justify-center px-10 py-9 drop-shadow-[0_18px_35px_rgba(3,45,96,0.14)] sm:-right-6 sm:top-[2%] lg:-right-10">
+              <MessageCircle
+                aria-hidden="true"
+                preserveAspectRatio="none"
+                fill="#ffffff"
+                stroke="rgba(6, 26, 64, 0.12)"
+                strokeWidth={0.25}
+                className="pointer-events-none absolute inset-0 h-full w-full"
+              />
 
-              <p className="mt-1 text-sm font-bold">
-                Learn together.
-              </p>
+              <div className="relative z-10 text-center">
+                <p className="text-[9px] uppercase tracking-[0.25em] text-[#0B5CAB]">
+                  Community
+                </p>
+
+                <p className="mt-1 whitespace-nowrap text-sm font-bold text-[#061A40]">
+                  Learn together.
+                </p>
+              </div>
             </div>
 
             {/* Curiosity label */}
-            <div className="absolute bottom-[8%] left-[0%] z-20 rounded-full border border-[#061A40]/10 bg-white/90 px-4 py-2 text-[9px] font-semibold uppercase tracking-[0.2em] text-[#061A40]/50 shadow-lg backdrop-blur-md">
-              Curiosity → Creation
+            <div className="absolute bottom-[8%] left-[0%] z-20 inline-flex items-center gap-1.5 rounded-full border border-[#00A1E0]/25 bg-gradient-to-r from-[#EEF7FF] via-white to-[#F3EEFF] px-4 py-2 text-[9px] font-bold uppercase tracking-[0.2em] text-[#0B5CAB] shadow-lg backdrop-blur-md">
+              Curiosity <ArrowRight className="h-3 w-3 text-[#8B5CF6]" aria-hidden="true" /> Creation
             </div>
-          </div>
-        </div>
-
-        {/* ================================================
-            BOTTOM
-        ================================================= */}
-        <div className="mt-10 flex items-center justify-between border-t border-[#061A40]/10 pt-6">
-          <p className="hidden max-w-md text-xs leading-5 text-[#061A40]/35 sm:block">
-            Learn something new. Build something meaningful. Find people who
-            want to build with you.
-          </p>
-
-          <div className="ml-auto flex items-center gap-3 text-[9px] font-semibold uppercase tracking-[0.25em] text-[#0B5CAB]">
-            <span className="h-2 w-2 rounded-full bg-[#00A1E0]" />
-
-            Community • Collaboration • Growth
           </div>
         </div>
       </div>
