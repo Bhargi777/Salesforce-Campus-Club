@@ -1,6 +1,7 @@
-"use client";
+/*  */"use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { ArrowRight } from "lucide-react";
 
 const activities = [
   {
@@ -35,6 +36,46 @@ const activities = [
 
 export default function WhatWEDo() {
   const [active, setActive] = useState(0);
+  const itemRefs = useRef<(HTMLButtonElement | null)[]>([]);
+
+  useEffect(() => {
+    let rafId = 0;
+
+    const updateActiveOnScroll = () => {
+      rafId = 0;
+      const focalY = window.innerHeight * 0.62;
+      let closestIndex = 0;
+      let closestDistance = Number.POSITIVE_INFINITY;
+
+      itemRefs.current.forEach((el, index) => {
+        if (!el) return;
+        const rect = el.getBoundingClientRect();
+        const itemCenter = rect.top + rect.height / 2;
+        const distance = Math.abs(itemCenter - focalY);
+        if (distance < closestDistance) {
+          closestDistance = distance;
+          closestIndex = index;
+        }
+      });
+
+      setActive((prev) => (prev === closestIndex ? prev : closestIndex));
+    };
+
+    const handleScroll = () => {
+      if (rafId) return;
+      rafId = window.requestAnimationFrame(updateActiveOnScroll);
+    };
+
+    updateActiveOnScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    window.addEventListener("resize", handleScroll, { passive: true });
+
+    return () => {
+      if (rafId) window.cancelAnimationFrame(rafId);
+      window.removeEventListener("scroll", handleScroll);
+      window.removeEventListener("resize", handleScroll);
+    };
+  }, []);
 
   return (
     <section
@@ -67,11 +108,7 @@ export default function WhatWEDo() {
 
           <div>
 
-            <p className="text-[10px] font-semibold uppercase tracking-[0.35em] text-[#69D7FF] sm:text-xs">
-              How we grow
-            </p>
-
-            <h2 className="mt-5 text-[17vw] font-black leading-[0.9] tracking-[-0.08em] sm:text-[13vw] lg:text-[9vw] pb-2">
+            <h2 className="text-[17vw] font-black leading-[0.9] tracking-[-0.08em] sm:text-[13vw] lg:text-[9vw] pb-2">
                 WHAT
                 <br />
 
@@ -107,8 +144,10 @@ export default function WhatWEDo() {
             return (
               <button
                 key={activity.number}
+                ref={(el) => {
+                  itemRefs.current[index] = el;
+                }}
                 type="button"
-                onMouseEnter={() => setActive(index)}
                 onFocus={() => setActive(index)}
                 onClick={() => setActive(index)}
                 className="group block w-full border-b border-white/10 text-left"
@@ -120,7 +159,7 @@ export default function WhatWEDo() {
                     gap-6
                     py-8
                     transition-all
-                    duration-500
+                    duration-200
                     sm:py-10
                     lg:grid-cols-[100px_1fr_0.8fr_60px]
                     lg:items-center
@@ -138,11 +177,11 @@ export default function WhatWEDo() {
 
                   <span
                     className={`
-                      text-xs font-medium tracking-[0.2em] transition-colors duration-300
+                      text-xs font-medium tracking-[0.2em] transition-colors duration-200
                       ${
                         isActive
                           ? "text-[#69D7FF]"
-                          : "text-[#69D7FF] lg:text-white/20"
+                          : "text-white/20"
                       }
                     `}
                   >
@@ -154,13 +193,13 @@ export default function WhatWEDo() {
 
                   <h3
                     className={`
-                      text-5xl font-black tracking-[-0.05em] transition-all duration-500
+                      text-5xl font-black tracking-[-0.05em] transition-all duration-200
                       sm:text-6xl
                       lg:text-7xl
                       ${
                         isActive
                           ? "translate-x-1 text-white"
-                          : "text-white lg:translate-x-0 lg:text-white/30"
+                          : "translate-x-0 text-white/30"
                       }
                     `}
                   >
@@ -172,11 +211,11 @@ export default function WhatWEDo() {
 
                   <div
                     className={`
-                      max-w-md transition-all duration-500
+                      max-w-md transition-all duration-200
                       ${
                         isActive
                           ? "opacity-100"
-                          : "opacity-100 lg:opacity-40"
+                          : "opacity-40"
                       }
                     `}
                   >
@@ -202,7 +241,7 @@ export default function WhatWEDo() {
                             ${
                               isActive
                                 ? "border-[#69D7FF]/20 bg-[#69D7FF]/5 text-[#69D7FF]"
-                                : "border-[#69D7FF]/20 bg-[#69D7FF]/5 text-[#69D7FF] lg:border-white/10 lg:bg-transparent lg:text-white/25"
+                                : "border-white/10 bg-transparent text-white/25"
                             }
                           `}
                         >
@@ -228,7 +267,7 @@ export default function WhatWEDo() {
                       border
                       text-lg
                       transition-all
-                      duration-500
+                      duration-200
                       lg:flex
                       ${
                         isActive
@@ -237,30 +276,13 @@ export default function WhatWEDo() {
                       }
                     `}
                   >
-                    →
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </span>
 
                 </div>
               </button>
             );
           })}
-
-        </div>
-
-
-        {/* =================================================
-            BOTTOM STATEMENT
-        ================================================= */}
-
-        <div className="mt-16 flex flex-col gap-5 border-t border-white/10 pt-7 sm:flex-row sm:items-center sm:justify-between">
-
-          <p className="text-[10px] uppercase tracking-[0.3em] text-white/25">
-            Community • Collaboration • Growth
-          </p>
-
-          <p className="max-w-sm text-xs leading-5 text-white/30 sm:text-right">
-            Every activity is an opportunity to discover something new.
-          </p>
 
         </div>
 

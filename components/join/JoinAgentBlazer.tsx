@@ -1,4 +1,6 @@
 
+import { ArrowRight } from "lucide-react";
+
 export default function JoinAgentblazer() {
   return (
     <section
@@ -48,8 +50,8 @@ export default function JoinAgentblazer() {
           className="group mt-10 inline-flex items-center gap-4 rounded-full bg-white px-7 py-4 text-sm font-bold tracking-wide text-[#061A40] transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl"
         >
           JOIN SALESFORCE CAMPUS CLUB
-          <span className="text-lg transition-transform duration-300 group-hover:translate-x-1">
-            →
+          <span className="transition-transform duration-300 group-hover:translate-x-1">
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </span>
         </a>
       </div>

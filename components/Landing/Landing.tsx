@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import { ArrowRight } from "lucide-react";
 import Navbar from "../navbar/Navbar";
 
 
@@ -129,25 +130,24 @@ export default function Landing() {
                 items-center
                 gap-4
                 rounded-full
-                border
-                border-white/20
-                bg-white/[0.06]
+                bg-white
                 px-5
                 py-3
-                backdrop-blur-md
+                text-[#050B18]
                 transition
                 duration-300
-                hover:border-[#69D7FF]/60
-                hover:bg-[#00A1E0]/10
+                hover:-translate-y-0.5
+                hover:bg-[#E6F6FF]
+                hover:shadow-[0_12px_35px_rgba(105,215,255,0.25)]
               "
             >
 
-              <span className="text-xs font-semibold uppercase tracking-[0.2em]">
+              <span className="text-xs font-bold uppercase tracking-[0.2em]">
                 Explore the Club
               </span>
 
-              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-white text-[#050B18] transition duration-300 group-hover:translate-x-1">
-                →
+              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#050B18] text-white transition duration-300 group-hover:translate-x-1 group-hover:bg-[#0B5CAB]">
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </span>
 
             </button>
@@ -206,34 +206,6 @@ export default function Landing() {
 
       </section>
 
-
-      {/* =====================================================
-          BOTTOM
-      ===================================================== */}
-
-      <div className="absolute bottom-6 left-6 right-6 z-20 flex items-center justify-between sm:left-10 sm:right-10 lg:left-16 lg:right-16">
-
-        <p className="text-[9px] uppercase tracking-[0.3em] text-white/25">
-          Community • Collaboration • Growth
-        </p>
-
-        <div className="flex items-center gap-3">
-
-          <span className="hidden text-[9px] uppercase tracking-[0.3em] text-white/25 sm:block">
-            Explore
-          </span>
-
-          <span className="flex h-8 w-8 animate-bounce items-center justify-center rounded-full border border-white/10 text-xs text-white/50">
-            ↓
-          </span>
-
-        </div>
-
-      </div>
-
-
-        
-    
       <Navbar
         open={menuOpen}
         onClose={() => setMenuOpen(false)}

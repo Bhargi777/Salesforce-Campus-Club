@@ -1,5 +1,6 @@
 "use client";
 
+import { ArrowRight } from "lucide-react";
 
 import SiteHeader from "@/components/header/SiteHeader";
 import Footer from "@/components/footer/Footer";
@@ -216,7 +217,7 @@ export default function JoinPage() {
                   </span>
 
                   <span className="text-[#0B5CAB] opacity-0 transition duration-300 group-hover:opacity-100">
-                    →
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </span>
 
                 </div>
@@ -505,7 +506,7 @@ export default function JoinPage() {
             JOIN SALESFORCE CAMPUS CLUB
 
             <span className="transition duration-300 group-hover:translate-x-1">
-              →
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </span>
 
           </a>

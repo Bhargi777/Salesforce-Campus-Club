@@ -1,3 +1,5 @@
+import { ArrowRight } from "lucide-react";
+
 const events = [
   {
     number: "01",
@@ -206,7 +208,7 @@ export default function Events() {
                   "
                 >
                   Explore
-                  <span className="text-sm">→</span>
+                  <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                 </button>
 
               </div>
@@ -291,7 +293,7 @@ export default function Events() {
                       group-hover:text-[#42D5FF]
                     "
                   >
-                    →
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </span>
 
                 </div>
@@ -300,25 +302,6 @@ export default function Events() {
 
             </article>
           ))}
-
-        </div>
-
-
-        {/* ───────────────── BOTTOM LINE ───────────────── */}
-
-        <div className="mt-20 border-t border-white/10 pt-8">
-
-          <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-
-            <p className="max-w-lg text-sm leading-6 text-white/30">
-              Something new is always happening inside Salesforce Campus Club.
-            </p>
-
-            <span className="text-[9px] font-semibold uppercase tracking-[0.35em] text-[#42D5FF]">
-              Learn • Build • Experiment
-            </span>
-
-          </div>
 
         </div>
 
