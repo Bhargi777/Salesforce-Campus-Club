@@ -1,6 +1,6 @@
 ﻿/**
  * Computes rarity-based linear points for an answer given how many players
- * selected the same canonical answer (`count`) out of all valid answers (`validTotal`).
+ * picked the same canonical answer (`count`) out of all valid answers (`validTotal`).
  */
 export function scoreFor(
   count: number,
@@ -33,10 +33,12 @@ export interface ComputeRoundScoresResult {
 export function computeRoundScores(
   args: ComputeRoundScoresArgs
 ): ComputeRoundScoresResult {
+  const entries = Object.entries(args.validAnswerIdByPlayer);
   const countByAnswer: Record<string, number> = {};
   let validTotal = 0;
 
-  for (const answerId of Object.values(args.validAnswerIdByPlayer)) {
+  // Step 1: count how many players chose each valid canonical answer
+  for (const [, answerId] of entries) {
     if (answerId === null) {
       continue;
     }
@@ -44,8 +46,9 @@ export function computeRoundScores(
     validTotal += 1;
   }
 
+  // Step 2: calculate each player's points using those counts
   const pointsByPlayer: Record<string, number> = {};
-  for (const [playerId, answerId] of Object.entries(args.validAnswerIdByPlayer)) {
+  for (const [playerId, answerId] of entries) {
     if (answerId === null) {
       pointsByPlayer[playerId] = 0;
       continue;

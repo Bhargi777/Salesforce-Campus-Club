@@ -1,10 +1,11 @@
 ﻿import { MAX_ANSWER_LEN } from './constants.js';
 
+const COMBINING_MARKS_RE = /[\u0300-\u036f]/g;
+const NON_ALNUM_RE = /[^\p{L}\p{N}]+/gu;
+
 /**
- * Normalizes a player answer or alias for bank lookup and deduplication:
- * NFKD decomposition, strip combining diacritics, lowercase, replace
- * non-letter/number characters with spaces, collapse whitespace, trim,
- * and truncate to MAX_ANSWER_LEN. Never throws.
+ * Cleans up a player answer or alias for bank lookup and grouping.
+ * Never throws, even on unexpected input.
  */
 export function normalize(raw: string): string {
   try {
@@ -13,11 +14,10 @@ export function normalize(raw: string): string {
     }
 
     const cleaned = raw
-      .normalize('NFKD')
-      .replace(/[\u0300-\u036f]/g, '')
+      .normalize('NFKD') // Split accented characters into base letter + accent mark
+      .replace(COMBINING_MARKS_RE, '') // Drop the accent marks
       .toLowerCase()
-      .replace(/[^\p{L}\p{N}]+/gu, ' ')
-      .replace(/\s+/g, ' ')
+      .replace(NON_ALNUM_RE, ' ') // Turn punctuation/emojis/extra spaces into one space
       .trim();
 
     return cleaned.slice(0, MAX_ANSWER_LEN).trim();
