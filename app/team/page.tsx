@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import BlueprintArt from "@/components/blueprint/BlueprintArt";
 import { useLenis } from "lenis/react";
 import { useEffect, useRef, useState } from "react";
 
@@ -395,7 +394,6 @@ export default function TeamPage() {
           RECRUITMENT CTA
       ===================================================== */}
       <section className="bg-[#0B5CAB] relative overflow-hidden px-6 py-24 sm:px-10 lg:px-16 lg:py-28">
-      <BlueprintArt />
         <div className="relative mx-auto max-w-4xl text-center">
           <p className="text-[11px] uppercase tracking-[0.35em] text-white/70">
             Recruitment in progress
