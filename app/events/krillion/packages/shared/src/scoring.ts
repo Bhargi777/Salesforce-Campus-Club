@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Computes rarity-based linear points for an answer given how many players
  * picked the same canonical answer (`count`) out of all valid answers (`validTotal`).
  */

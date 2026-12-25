@@ -1,4 +1,4 @@
-﻿export const K = {
+export const K = {
   gameState: (gameId: string): string => `game:${gameId}:state`,
   players: (gameId: string): string => `game:${gameId}:players`,
   session: (playerId: string): string => `session:${playerId}`,

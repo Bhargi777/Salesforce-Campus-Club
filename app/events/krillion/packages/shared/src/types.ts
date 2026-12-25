@@ -1,4 +1,4 @@
-﻿export type RoundState =
+export type RoundState =
   | 'LOBBY'
   | 'QUESTION_OPEN'
   | 'LOCKED'

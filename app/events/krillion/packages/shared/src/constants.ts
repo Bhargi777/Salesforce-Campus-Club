@@ -1,4 +1,4 @@
-﻿export const MAX_ANSWER_LEN = 60;
+export const MAX_ANSWER_LEN = 60;
 export const SUBMIT_GRACE_MS = 300;
 export const LLM_AUTO_ACCEPT = 0.85;
 export const LLM_AUTO_REJECT = 0.95;

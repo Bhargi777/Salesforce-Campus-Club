@@ -1,4 +1,4 @@
-﻿import { matchBank } from '../fuzzy.js';
+import { matchBank } from '../fuzzy.js';
 import { normalize } from '../normalize.js';
 import { computeRoundScores } from '../scoring.js';
 import type { Answer, Question } from '../types.js';

@@ -1,4 +1,4 @@
-﻿import { z } from 'zod';
+import { z } from 'zod';
 import { JOIN_NAME_MAX, JOIN_NAME_MIN, MAX_ANSWER_LEN } from './constants.js';
 
 export const RoundStateSchema = z.enum([
@@ -15,13 +15,17 @@ export const RoundStateSchema = z.enum([
 export const VerdictStatusSchema = z.enum(['valid', 'invalid', 'pending']);
 export const VerdictSourceSchema = z.enum(['bank', 'fuzzy', 'cache', 'llm', 'admin']);
 
-export const VerdictSchema = z.object({
-  status: VerdictStatusSchema,
-  answerId: z.string().min(1).nullable(),
-  confidence: z.number().min(0).max(1),
-  source: VerdictSourceSchema,
-  suggestedCanonical: z.string().min(1).nullable(),
-});
+export const VerdictSchema = z
+  .object({
+    status: VerdictStatusSchema,
+    answerId: z.string().min(1).nullable(),
+    confidence: z.number().min(0).max(1),
+    source: VerdictSourceSchema,
+    suggestedCanonical: z.string().min(1).nullable(),
+  })
+  .refine((v) => (v.status === 'valid') === (v.answerId !== null), {
+    message: 'answerId must be non-null if and only if status is valid',
+  });
 
 export const LeaderboardEntrySchema = z.object({
   playerId: z.string().min(1),
@@ -52,7 +56,7 @@ export const RevealPayloadSchema = z.object({
   validTotal: z.number().int().nonnegative(),
   points: z.number().int().nonnegative(),
   totalScore: z.number().int().nonnegative(),
-  distribution: z.array(RevealDistributionItemSchema),
+  distribution: z.array(RevealDistributionItemSchema).max(10),
 });
 
 export const ValidationExampleSchema = z.object({
@@ -174,7 +178,7 @@ export type RoundLockedPayload = z.infer<typeof QuestionIdPayloadSchema>;
 export type RoundVerifyingPayload = z.infer<typeof QuestionIdPayloadSchema>;
 
 export const LeaderboardUpdateSchema = z.object({
-  top: z.array(LeaderboardEntrySchema),
+  top: z.array(LeaderboardEntrySchema).max(10),
   me: LeaderboardEntrySchema.nullable(),
 });
 export type LeaderboardUpdatePayload = z.infer<typeof LeaderboardUpdateSchema>;
@@ -235,7 +239,7 @@ export const AdminPendingSchema = z.object({
 export type AdminPendingPayload = z.infer<typeof AdminPendingSchema>;
 
 export const AdminLeaderboardSchema = z.object({
-  top: z.array(LeaderboardEntrySchema),
+  top: z.array(LeaderboardEntrySchema).max(20),
 });
 export type AdminLeaderboardPayload = z.infer<typeof AdminLeaderboardSchema>;
 
@@ -243,3 +247,10 @@ export const AdminAckSchema = z.object({
   ok: z.boolean(),
   error: z.string().optional(),
 });
+
+export const createAdminDataAckSchema = <T extends z.ZodTypeAny>(dataSchema: T) =>
+  AdminAckSchema.extend({
+    data: dataSchema.optional(),
+  });
+
+export const ReviewListAckSchema = createAdminDataAckSchema(z.array(PendingGroupSchema));

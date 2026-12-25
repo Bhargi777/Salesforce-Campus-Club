@@ -1,4 +1,4 @@
-﻿import type { PendingGroup, RevealPayload } from './types.js';
+import type { PendingGroup, RevealPayload } from './types.js';
 import type {
   AdminCountsPayload,
   AdminLeaderboardPayload,

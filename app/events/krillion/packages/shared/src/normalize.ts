@@ -1,4 +1,4 @@
-﻿import { MAX_ANSWER_LEN } from './constants.js';
+import { MAX_ANSWER_LEN } from './constants.js';
 
 const COMBINING_MARKS_RE = /[\u0300-\u036f]/g;
 const NON_ALNUM_RE = /[^\p{L}\p{N}]+/gu;
