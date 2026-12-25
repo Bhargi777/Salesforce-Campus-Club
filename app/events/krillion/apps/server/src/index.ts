@@ -7,6 +7,7 @@ import Fastify, { type FastifyError, type FastifyInstance } from 'fastify';
 import { Redis } from 'ioredis';
 import { Server, type ExtendedError } from 'socket.io';
 import type { IRepo, IVerification } from '@krillion/shared';
+import { registerAdmin } from './admin/index.js';
 import { registerAuthRoutes, socketAuth } from './auth/index.js';
 import { createLeaderboard } from './leaderboard/index.js';
 import { createRoundManager, type RoundManager } from './realtime/roundManager.js';
@@ -125,13 +126,13 @@ async function main() {
     redisErrorLogged = false;
   });
 
-  // Plug the real modules in here. createRepo already exists but is not wired yet; M3 and M5 are still placeholders:
+  // Plug the real modules in here. createRepo already exists but is not wired yet; M3 is still a placeholder:
   //   const repo = createRepo(env.DATABASE_URL);                                  // M6, src/db/repo.ts
   //   const verification = createVerification({ redis, repo });                   // M3, src/verification
-  //   createServer({ env, redis, repo, verification, registerAdmin });            // registerAdmin: M5, src/admin
+  //   createServer({ env, redis, repo, verification, registerAdmin: ... });
   // Until they are wired createServer falls back to the in-memory stubs.
-  const server = createServer({ env, redis });
-  console.warn('Using in-memory stubs for repo, verification and admin: data is lost on restart.');
+  const server = createServer({ env, redis, registerAdmin: (deps) => registerAdmin({ ...deps, gameId: env.GAME_ID }) });
+  console.warn('Using in-memory stubs for repo and verification: data is lost on restart.');
 
   const shutdown = async () => {
     await server.close();
