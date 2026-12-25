@@ -71,7 +71,7 @@ export function registerAuthRoutes(
   app: FastifyInstance,
   { env, repo, redis }: { env: ServerEnv; repo: IRepo; redis: RedisLike },
 ): void {
-  let joining = 0; // players that passed the capacity check but are not yet in the players hash
+  let joining = 0; // join requests in progress, each holding a seat until it ends
 
   app.post('/api/join', routeOptions(JOIN_LIMIT_PER_MINUTE), async (request, reply) => {
     const body = JoinBodySchema.safeParse(request.body);
@@ -79,12 +79,12 @@ export function registerAuthRoutes(
     const { code, name } = body.data;
     if (!secretEquals(code, env.JOIN_CODE)) return reply.code(401).send({ error: 'wrong join code' });
 
-    const joined = await redis.hlen(K.players(env.GAME_ID));
-    if (joined + joining >= env.MAX_PLAYERS) return reply.code(403).send({ error: 'game is full' });
-
+    // Reserve before the await: a join that finishes while HLEN is pending must still be counted.
+    const reserved = ++joining;
     const playerId = randomUUID();
-    joining += 1;
     try {
+      const joined = await redis.hlen(K.players(env.GAME_ID));
+      if (joined + reserved > env.MAX_PLAYERS) return reply.code(403).send({ error: 'game is full' });
       await repo.upsertPlayer({ id: playerId, displayName: name });
       await redis.hset(K.players(env.GAME_ID), playerId, name);
     } finally {

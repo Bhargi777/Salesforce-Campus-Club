@@ -69,6 +69,42 @@ describe('POST /api/join', () => {
     expect(await redis.hlen(K.players('g'))).toBe(3);
   });
 
+  it('enforces MAX_PLAYERS when a slow player count overlaps another join', async () => {
+    const { post, redis, repo } = await setup({ MAX_PLAYERS: 1 });
+    const gate = () => {
+      let open!: () => void;
+      const closed = new Promise<void>((r) => { open = r; });
+      return { closed, open };
+    };
+    const [bSaving, bSave, aCounting, aCount] = [gate(), gate(), gate(), gate()];
+    const upsert = repo.upsertPlayer;
+    repo.upsertPlayer = async (p) => {
+      bSaving.open();
+      await bSave.closed;
+      await upsert(p);
+    };
+    const hlen = redis.hlen;
+    const join = (name: string) => post('/api/join', { code: 'CODE', name }).then((r) => r.statusCode);
+
+    const b = join('Bob');
+    await bSaving.closed; // B holds the only seat but is not in the players hash yet
+    redis.hlen = async (key) => {
+      const stale = await hlen(key);
+      aCounting.open();
+      await aCount.closed;
+      return stale;
+    };
+    const a = join('Ann');
+    await aCounting.closed; // A has read a count of 0
+    bSave.open();
+    const bStatus = await b;
+    aCount.open();
+
+    expect([bStatus, await a]).toEqual([200, 403]);
+    redis.hlen = hlen;
+    expect(await redis.hlen(K.players('g'))).toBe(1);
+  });
+
   it('lets 500 players behind one IP join, then limits a flood', async () => {
     const { post } = await setup({ MAX_PLAYERS: 5000 });
     for (let i = 0; i < 500; i++) {

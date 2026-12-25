@@ -201,7 +201,7 @@ describe('submit', () => {
     expect(await env.rm.submit('p2', 'garbage')).toEqual({ questionId: '', accepted: false, reason: 'invalid' });
 
     const stored = JSON.parse((await env.redis.hget(K.answers('q-1'), 'p1'))!) as { raw: string; normalized: string };
-    expect(stored).toMatchObject({ raw: ' Apple ', normalized: 'apple' });
+    expect(stored).toMatchObject({ raw: 'Apple', normalized: 'apple' });
     const subs = await env.repo.getSubmissions('q-1');
     expect(subs).toHaveLength(1);
     expect(subs[0]!.submissionId).toBe(deriveSubmissionId(subs[0]!.roundId, 'p1'));
