@@ -4,3 +4,9 @@ body {
   margin: 0;
   background: #050b18;
 }
+
+.blueprint-dash { stroke-dasharray: 6 6; animation: blueprint-dashmove 3s linear infinite; }
+@keyframes blueprint-dashmove { to { stroke-dashoffset: -24; } }
+@media (prefers-reduced-motion: reduce) {
+  .blueprint-dash { animation: none; }
+}
