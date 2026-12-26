@@ -214,9 +214,11 @@ export default function TeamPage() {
               lg:[--w:min(290px,calc((100cqw-var(--g)*3.464)/4))]
             "
           >
-            <h1 className="mb-10 text-5xl font-light uppercase leading-[1.2] tracking-[0.14em] text-[#69D7FF] sm:text-6xl lg:absolute lg:right-0 lg:top-0 lg:mb-0 lg:text-center lg:text-[length:calc(var(--w)*0.26)]">
-              Team <span className="block">2026</span>
-            </h1>
+            <h1 className="mb-10 pb-2 pr-3 text-5xl font-black uppercase leading-[0.9] tracking-[-0.08em] text-[#1E4E9C] sm:text-6xl lg:absolute lg:right-0 lg:top-0 lg:mb-0 lg:text-center lg:text-[length:calc(var(--w)*0.26)]">
+  Team <span className="block">2026</span>
+</h1>
+
+
 
             <ul className="mx-auto grid w-fit auto-rows-[var(--hr)] grid-cols-[repeat(2,var(--p))] pr-[calc(var(--w)-var(--p))] sm:grid-cols-[repeat(3,var(--p))] lg:grid-cols-[repeat(5,var(--p))]">
               {members.map((member, i) => (
@@ -260,131 +262,6 @@ export default function TeamPage() {
           </ul>
         </div>
       </section>
-
-      {/* =====================================================
-          TEAM PHILOSOPHY
-      ===================================================== */}
-      <section className="relative overflow-hidden bg-[#0D1526] px-6 py-24 text-white sm:px-10 lg:px-16 lg:py-32">
-        {/* Grid (scroll parallax) */}
-        <div
-          ref={philosophyBgRef}
-          className="pointer-events-none absolute inset-0 opacity-[0.035] will-change-transform"
-          style={{
-            backgroundImage: `
-              linear-gradient(rgba(255,255,255,0.7) 1px, transparent 1px),
-              linear-gradient(90deg, rgba(255,255,255,0.7) 1px, transparent 1px)
-            `,
-            backgroundSize: "70px 70px",
-          }}
-        />
-
-        <div className="relative mx-auto max-w-[1400px]">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#8FB8EE]">
-            How we work
-          </p>
-
-          <h2
-            className="
-              mt-6
-              max-w-5xl
-              text-6xl
-              font-black
-              leading-[0.84]
-              tracking-[-0.07em]
-              sm:text-8xl
-              lg:text-[7vw]
-            "
-          >
-            NO ONE
-            <br />
-            <span className="pb-3 pr-4 text-[#8FB8EE]">
-              BUILDS ALONE.
-            </span>
-          </h2>
-
-          <div className="mt-12 grid gap-8 border-t border-white/10 pt-10 lg:grid-cols-[1fr_1fr]">
-            <p className="max-w-xl text-lg leading-8 text-white/70 sm:text-xl">
-              Every role contributes to the same goal: creating a community
-              where students can learn from one another and actually build
-              things together.
-            </p>
-
-            <p className="max-w-xl text-sm leading-7 text-white/70">
-              From organizing a workshop to finding the right resource, from
-              planning a hackathon to helping someone with their first
-              Salesforce project, the club works because people contribute in
-              different ways.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* =====================================================
-          RECRUITMENT CTA
-      ===================================================== */}
-      <section className="bg-[#0B5CAB] relative overflow-hidden px-6 py-24 sm:px-10 lg:px-16 lg:py-28">
-        <div className="relative mx-auto max-w-4xl text-center">
-          <p className="text-[11px] uppercase tracking-[0.35em] text-white/70">
-            Recruitment in progress
-          </p>
-
-          <h2
-            className="
-              mt-5
-              text-6xl
-              font-black
-              leading-[0.84]
-              tracking-[-0.07em]
-              sm:text-8xl
-              lg:text-[7vw]
-            "
-          >
-            YOUR ROLE.
-            <br />
-            <span className="bg-gradient-to-r from-white to-[#BDEFFF] bg-clip-text pb-3 pr-4 text-transparent">
-              YOUR IMPACT.
-            </span>
-          </h2>
-
-          <p className="mx-auto mt-7 max-w-xl text-sm leading-7 text-white/70 sm:text-base">
-            Our team is growing. Keep an eye out for recruitment updates and
-            opportunities to take part in the next chapter of Salesforce
-            Campus Club.
-          </p>
-
-          <Link
-            href="https://forms.cloud.microsoft/r/uayWukJAGZ"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="
-              mt-8
-              inline-flex
-              items-center
-              gap-4
-              rounded-full
-              bg-white
-              px-7
-              py-4
-              text-sm
-              font-bold
-              text-[#141B2A]
-              transition
-              duration-300
-              hover:-translate-y-1
-              hover:shadow-xl
-              focus-visible:outline-none
-              focus-visible:ring-2
-              focus-visible:ring-white
-              focus-visible:ring-offset-2
-              focus-visible:ring-offset-[#0A3A75]
-            "
-          >
-            JOIN SALESFORCE CAMPUS CLUB
-            <span aria-hidden="true">→</span>
-          </Link>
-        </div>
-      </section>
-
       <Footer />
 
     </main>
